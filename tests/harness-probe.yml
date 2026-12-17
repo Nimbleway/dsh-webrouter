@@ -1,0 +1,9 @@
+- id: headless-startup
+  disabled: true
+- id: headless-runner
+  disabled: true
+- insert:
+    - id: probe
+      name: ./harness-probe.mjs
+- id: plan-mode
+  disabled: true

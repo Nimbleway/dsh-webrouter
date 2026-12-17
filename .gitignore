@@ -1,0 +1,6 @@
+.verify/
+node_modules/
+lib/
+*.tgz
+__pycache__/
+.runtime-env/
